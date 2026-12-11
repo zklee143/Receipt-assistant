@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+05_Work/*
+!05_Work/.gitkeep
+00_Sermon_Inbox/*
+!00_Sermon_Inbox/.gitkeep
+03_Voice/**/*.m4a
+03_Voice/**/*.wav
+03_Voice/**/*.mp3
+07_Final_Videos/**/*.mp4
+04_Media/**/*.mp3
+04_Media/**/*.wav
+04_Media/**/*.jpg
+04_Media/**/*.png
+.DS_Store

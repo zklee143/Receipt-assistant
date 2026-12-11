@@ -1,0 +1,42 @@
+# 채널 설정 — 목사님이 바꾸고 싶은 것만 고치면 됩니다. (# 뒤는 설명)
+channel:
+  name: "채널 이름을 정해 주세요"        # 예: "말씀 한 조각", "Grace Bites"
+  handle: "@your_channel"
+  languages: [ko, en]                  # 한국어 + 영어 자막
+  preacher_name: "목사님 성함"          # 설교 쇼츠 하단에 표시
+
+style:
+  bg_top: "#0b1f3a"        # 배경색(위)
+  bg_bottom: "#06142a"     # 배경색(아래)
+  accent: "#ffc857"        # 강조색(노랑)
+  accent2: "#7fd3ff"       # 보조 강조색(하늘)
+  text: "#ffffff"
+  font_file: ""            # 비워두면 자동으로 한글 폰트를 찾음
+  subtitle_font: "Apple SD Gothic Neo"   # 쇼츠 자막 글꼴 이름 (Mac 기본)
+
+shorts:
+  min_sec: 30
+  max_sec: 60
+  title_on_top: true
+  subtitle_chars_per_line: 14   # 한 줄 자막 글자 수 (세로 화면)
+  show_preacher_name: true
+
+long:
+  target_minutes: [6, 10]
+  reading_chars_per_sec: 6.5    # 녹음 파일이 없을 때 장면 길이 계산용
+
+transcribe:
+  model: "large-v3-turbo"   # 정확도 높음. 느리면 "small" 로 바꾸기
+  language: "ko"
+
+topics:   # 주제 조사용 검색어 (find_topics.py)
+  queries:
+    - "sermon shorts"
+    - "gospel explained"
+    - "hymn story"
+    - "설교 쇼츠"
+    - "복음이란"
+    - "찬송가 이야기"
+    - "foreigners Korea reaction culture"
+  days: 30
+  max_per_query: 15
