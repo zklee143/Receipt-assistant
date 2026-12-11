@@ -5,6 +5,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def keep_awake():
+    """Mac: 이 프로그램이 도는 동안에만 잠자기 방지(화면은 꺼져도 됨). 프로그램이 끝나면 자동 해제."""
+    if sys.platform == "darwin" and shutil.which("caffeinate") and not os.environ.get("AYS_AWAKE"):
+        os.environ["AYS_AWAKE"] = "1"
+        subprocess.Popen(["caffeinate", "-i", "-w", str(os.getpid())],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+keep_awake()
+
+
 def load_config():
     import yaml
     with open(ROOT / "config" / "channel.yaml", encoding="utf-8") as f:
