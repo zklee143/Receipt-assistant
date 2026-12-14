@@ -1,0 +1,18 @@
+# 형식 예시(시험용). 실제 영상은 조사한 사실로 새로 쓴다.
+title: "예시: 한국 편의점이 신기한 이유"
+pillar: E
+format: short
+music: auto
+youtube:
+  titles: ["예시 제목 #shorts"]
+  description: "시험용 예시 영상입니다."
+  hashtags: ["#shorts"]
+thumbnails:
+  - {top: "예시", main: "형식 확인용"}
+scenes:
+  - heading: "형식 확인용\n예시 영상"
+    narration: "이 영상은 프로그램이 정상 작동하는지 확인하기 위한 예시입니다."
+  - tag: "예시"
+    heading: "장면에는 핵심 3개 이하"
+    points: ["제목", "핵심 문장", "근거"]
+    narration: "화면에는 핵심만 보이고, 설명은 목소리와 자막으로 전달합니다."
